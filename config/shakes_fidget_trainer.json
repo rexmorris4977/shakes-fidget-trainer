@@ -1,0 +1,7 @@
+{
+  "package": "shakes-fidget-trainer",
+  "target": "Shakes and Fidget",
+  "version": "v3.4.5",
+  "arch": "x86_64",
+  "salt": "e1e7cb"
+}
